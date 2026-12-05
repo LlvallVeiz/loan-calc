@@ -1,0 +1,20 @@
+{
+  "type": "refinance_comparison",
+  "balance_cents": 8000000,
+  "old_annual_rate": 0.07,
+  "old_remaining_months": 240,
+  "new_annual_rate": 0.055,
+  "new_term_months": 240,
+  "closing_costs_cents": 300000,
+  "costs_financed": false,
+  "old_payment_cents": 62024,
+  "new_payment_cents": 55031,
+  "new_principal_cents": 8000000,
+  "monthly_savings_cents": 6993,
+  "break_even_month": 43,
+  "old_total_interest_cents": 6885711,
+  "new_total_interest_cents": 5207422,
+  "interest_saved_full_term_cents": 1678289,
+  "horizon_months": 240,
+  "horizon_net_benefit_cents": 1378289
+}

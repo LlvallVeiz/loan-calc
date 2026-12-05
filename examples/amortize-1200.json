@@ -1,0 +1,95 @@
+{
+  "type": "amortization",
+  "principal_cents": 120000,
+  "annual_rate": 0.06,
+  "months": 12,
+  "monthly_payment_cents": 10328,
+  "total_interest_cents": 3932,
+  "total_paid_cents": 123932,
+  "schedule": [
+    {
+      "month": 1,
+      "payment_cents": 10328,
+      "principal_cents": 9728,
+      "interest_cents": 600,
+      "balance_cents": 110272
+    },
+    {
+      "month": 2,
+      "payment_cents": 10328,
+      "principal_cents": 9777,
+      "interest_cents": 551,
+      "balance_cents": 100495
+    },
+    {
+      "month": 3,
+      "payment_cents": 10328,
+      "principal_cents": 9826,
+      "interest_cents": 502,
+      "balance_cents": 90669
+    },
+    {
+      "month": 4,
+      "payment_cents": 10328,
+      "principal_cents": 9875,
+      "interest_cents": 453,
+      "balance_cents": 80794
+    },
+    {
+      "month": 5,
+      "payment_cents": 10328,
+      "principal_cents": 9924,
+      "interest_cents": 404,
+      "balance_cents": 70870
+    },
+    {
+      "month": 6,
+      "payment_cents": 10328,
+      "principal_cents": 9974,
+      "interest_cents": 354,
+      "balance_cents": 60896
+    },
+    {
+      "month": 7,
+      "payment_cents": 10328,
+      "principal_cents": 10024,
+      "interest_cents": 304,
+      "balance_cents": 50872
+    },
+    {
+      "month": 8,
+      "payment_cents": 10328,
+      "principal_cents": 10074,
+      "interest_cents": 254,
+      "balance_cents": 40798
+    },
+    {
+      "month": 9,
+      "payment_cents": 10328,
+      "principal_cents": 10124,
+      "interest_cents": 204,
+      "balance_cents": 30674
+    },
+    {
+      "month": 10,
+      "payment_cents": 10328,
+      "principal_cents": 10175,
+      "interest_cents": 153,
+      "balance_cents": 20499
+    },
+    {
+      "month": 11,
+      "payment_cents": 10328,
+      "principal_cents": 10226,
+      "interest_cents": 102,
+      "balance_cents": 10273
+    },
+    {
+      "month": 12,
+      "payment_cents": 10324,
+      "principal_cents": 10273,
+      "interest_cents": 51,
+      "balance_cents": 0
+    }
+  ]
+}

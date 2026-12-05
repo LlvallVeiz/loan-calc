@@ -1,0 +1,8 @@
+Remaining balance: $80,000.00
+Old loan: 7%/yr, 240 months left, payment $620.24, remaining interest $68,857.11
+New loan: 5.5%/yr, 240 months, principal $80,000.00, payment $550.31, total interest $52,074.22
+Closing costs: $3,000.00 (paid upfront)
+Monthly savings: $69.93
+Break-even: month 43
+Interest saved over full terms: $16,782.89
+Net benefit at common horizon (240 months, payments + balance owed): $13,782.89
